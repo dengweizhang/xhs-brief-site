@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-11-27T19:03:07",
-  "count": 128,
+  "generated_at": "2026-11-28T19:03:08",
+  "count": 129,
   "reports": [
+    {
+      "date": "2026-11-28",
+      "time": "14:08",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-28 14:08:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-28",
+      "time": "13:43",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-28 13:43:23\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-28",
+      "time": "08:07",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-28 08:07:48\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-28",
+      "time": "02:06",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-28 02:06:55\n**Mode:** no_agent (script)\n**Status:** script failed\n\nScript exited with code 1\nstdout:\n没有抓到商品（页面可能被拦或结构变了）",
+      "chars": 188
+    },
+    {
+      "date": "2026-11-28",
+      "time": "01:42",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-28 01:42:23\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-27",
+      "time": "20:04",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-27 20:04:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-27",
+      "time": "19:03",
+      "kind": "每日简报",
+      "text": "**账号数据**\n- 粉丝 10、获赞与收藏 391、关注 44，与 11/27 记录完全一致；变化最大的三项都是 0：灵魂之爱 65、七秒之外 40、以终为始 25 全都没有变化\n- 已扫描 37 条笔记、合计 275 赞；距上次发布已 35 天，连续三次采集都是零增长\n- 采集脚本第一次运行时，浏览器 devtools 端口超时；第二次重试成功，数据为 CDP 实测\n- 已写入 `outputs/xhs-data/2026-11-28.json`\n\n**领域趋势**\n- 11/27 热榜：GTA6 玩家偷车救必死NPC 2167.79 万登顶，红山动物园结束吹针时代 2133.52 万新上榜（dataxapi.com）\n- 「搞笑」单日新增浏览 3.11 亿居首、「抽象」1.24 亿进前五；情感类最高赞仍是《一篇优秀作文成了我童年最大的遗憾》24,792（neodrop.ai 11/25 复盘）\n- 小红书双11报告：造景贴纸、脆皮捏捏进搜索前 12，情绪消费从「悦人」转「悦己」（ebrun.com 11/27）\n\n**行动建议**\n- 发《七秒之外》续篇，只写关闹钟那七秒\n- 写一次给没用小玩意付钱的三句自我说服\n\n站点已更新：main @ b11ecfb（Cloudflare Pages 自动重建）",
+      "chars": 562
+    },
     {
       "date": "2026-11-27",
       "time": "14:03",
@@ -640,20 +689,6 @@
       "chars": 133
     },
     {
-      "date": "2026-11-16",
-      "time": "01:17",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-16 01:17:48\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-15",
-      "time": "19:16",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-15 19:16:54\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 1 个\n  [特惠] QUECHUA山地徒步背包MH900 25升，纯白色  ￥599.90 / 8.6折 / 原价￥699.90",
-      "chars": 195
-    },
-    {
       "date": "2026-11-15",
       "time": "19:03",
       "kind": "每日简报",
@@ -665,20 +700,6 @@
       "time": "13:17",
       "kind": "aaefb4b5ccfb",
       "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-15 13:17:22\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-15",
-      "time": "13:15",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-15 13:15:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-15",
-      "time": "07:14",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-15 07:14:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
       "chars": 133
     },
     {
@@ -883,20 +904,6 @@
       "kind": "ab304646518c",
       "text": "推送失败：两次均返回 `HTTP 503: Terminal offline`，NOVA 电气鼠不在线（约间隔 10 秒重试一次），横幅未显示。设备联网后需重推。",
       "chars": 81
-    },
-    {
-      "date": "2026-10-29",
-      "time": "19:03",
-      "kind": "每日简报",
-      "text": "**账号数据**（第 12 次实测，2026-10-30 07:05）\n- 粉丝 10（自 10-19 起，12 次采集未变）· 关注 44 · 获赞与收藏 378（第 4 天静止）\n- 12 条在架笔记逐条比对，合计 107 赞，一分未动；《七秒之外》34 赞连续 9 次零增长\n- 无新笔记，距上次发布已八天\n\n**领域趋势**\n- 热榜一天没换批、整体回落约 3%（榜首 947.5 万→918.6 万），前 20 里 11 条是旅行/风景/手作，搞笑只剩遛狗法 732 万、打副本 812 万——跟风已晚两天 ｜46.la 实时热榜\n- 万圣节营销普遍转向萌系搞怪，恐怖尺度收缩，改走 IP 软萌 ｜网易 10-28\n- 10 月治理在存量复核期：AI 参与配图或改写须标注，模板化日更直接减推荐，同主体账号连带 ｜小多AI／搜狐\n\n**行动建议**\n- 今天发：我扮的是「正常上班的我」，纸袋挖洞即可\n- 明天补一条日常稿，给泡碗起个「隔夜缓刑法」\n\n站点已更新：main @ 1f1f6ef（origin/main 已对齐，Cloudflare Pages 重建中）",
-      "chars": 489
-    },
-    {
-      "date": "2026-10-29",
-      "time": "12:01",
-      "kind": "ab304646518c",
-      "text": "推送成功：`{\"ok\": true}`，「吃饭不积极 思想有问题」已经在 NOVA 电气鼠屏幕上显示，停留 300 秒（5 分钟）。",
-      "chars": 66
     }
   ]
 }
