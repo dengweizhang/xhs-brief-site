@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-11-28T19:03:08",
-  "count": 129,
+  "generated_at": "2026-12-04T07:52:32",
+  "count": 131,
   "reports": [
+    {
+      "date": "2026-12-04",
+      "time": "07:51",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-04 07:51:02\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 3 个\n  [特惠] KUIKMA网球渔夫帽T60-白色/条纹  ￥14.90 / 2.5折 / 原价￥59.90\n  [新品] DECATHLON儿童保暖紧身运动裤 - 板岩灰  ￥49.90 / 5折 / 原价￥99.90\n  [特惠] VAN RYSEL公路骑行头盔（亚洲版型+MIPS系统）RCR-F-原色  ￥699.90 / 7.8折 / 原价￥899.90",
+      "chars": 315
+    },
+    {
+      "date": "2026-12-04",
+      "time": "07:50",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-12-04 07:50:35\n**Mode:** no_agent (script)\n**Status:** script failed\n\nScript exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1320, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1386, in request\n    self._send_request(method, url, body, headers, encode_chunked)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1432, in _send_request\n    self.endheaders(body, encode_chunked=encode_chunked)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1381, in endheaders\n    self._send_output(message_body, encode_chunked=encode_chunked)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1141, in _send_output\n    self.send(msg)\n    ~~~~~~~~~^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1085, in send\n    self.connect()\n    ~~~~~~~~~~~~^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1527, in connect\n    self.sock = self._context.wrap_socket(self.sock,\n                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\n                                          server_hostname=server_hostname)\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/ssl.py\", line 457, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/ssl.py\", line 1088, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/ssl.py\", line 1384, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 165, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 118, in main\n    products = keep_stools(fetch_all())\n                           ~~~~~~~~~^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 59, in fetch_all\n    items, _ = fetch_page(None)\n               ~~~~~~~~~~^^^^^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 46, in fetch_page\n    with urllib.request.urlopen(req, timeout=25) as resp:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 187, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 487, in open\n    response = self._open(req, data)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 504, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n                              '_open', req)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 464, in _call_chain\n    result = func(*args)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1368, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1323, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>",
+      "chars": 5046
+    },
+    {
+      "date": "2026-12-04",
+      "time": "07:50",
+      "kind": "ab304646518c",
+      "text": "推送失败：两次都返回 `HTTP 503 Terminal offline`，且本机没有 `/dev/ttyACM*` 设备，说明 NOVA 电气鼠未连接/不在线。未推送成功。",
+      "chars": 88
+    },
+    {
+      "date": "2026-11-29",
+      "time": "14:58",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-29 14:58:08\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-29",
+      "time": "13:44",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-29 13:44:41\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-29",
+      "time": "08:57",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-29 08:57:30\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-29",
+      "time": "02:10",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-29 02:10:48\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-29",
+      "time": "01:44",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-29 01:44:24\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
+      "chars": 133
+    },
+    {
+      "date": "2026-11-28",
+      "time": "20:09",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-28 20:09:54\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 2 个\n  [特惠] QUECHUA男士单板雪鞋 ALL ROAD 900  ￥899.90 / 6折 / 原价￥1499.90\n  [特惠] QUECHUA女士冬季防水保暖徒步派克大衣 NH500 黑色  ￥399.90 / 6.7折 / 原价￥599.90",
+      "chars": 260
+    },
+    {
+      "date": "2026-11-28",
+      "time": "19:03",
+      "kind": "每日简报",
+      "text": "**账号数据**\n- 10 粉丝 / 393 赞藏（较前一日 +2）/ 关注 44；扫描 37 条笔记合计 277 赞（+2）\n- 变化最大三项：《七秒之外》40→42；获赞与收藏 391→393；粉丝 10→10（0）\n- 其余 36 条点赞零变动；已存 `~/ai-workbench/outputs/xhs-data/2026-11-29.json`（按北京日期接续序列）\n- 采集说明：CDP 首次启动 devtools 端口超时，重试后成功读到真实页面，不是导出兜底\n\n**领域趋势**\n- 11/28 热榜：田曦薇宋威龙皮衣同框 2301 万登顶；虎斑猫坐监控顶端像狮子王 2134 万第 4；拍日落被夸像苹果宣传片 2027 万第 10（dataxapi 11/28 08:04）\n- 小红书 11/28 视听生态治理：处置违规视听信息 8 万条、账号 324 个，点名 AI 魔改名著动画与批量转粗制短剧（经济观察网 / 薯管家公告）\n- 首页榜被可复现的生活动作占满：万能旅行拍照姿势 9475、古诗词里的中国 9348、海鸥雨 9032（dyso88 聚合 11/28 09:00）\n\n**行动建议**\n- 《七秒之外》回涨 2 赞，今天写「关闹钟那七秒」续篇，末句只问不升华\n- 拍一张窗边日落配今天最丧的一句话，手机直出、20 字以内\n\n站点已更新：main @ 4a37f64（本地 = origin/main = GitHub 远端 sha 一致，推送成功，Cloudflare Pages 将重建）",
+      "chars": 664
+    },
     {
       "date": "2026-11-28",
       "time": "14:08",
@@ -620,30 +690,9 @@
     },
     {
       "date": "2026-11-17",
-      "time": "07:22",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-17 07:22:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-17",
-      "time": "01:21",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-17 01:21:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 21 个商品，其中新出现 0 个",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-17",
       "time": "01:20",
       "kind": "aaefb4b5ccfb",
       "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-17 01:20:22\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-16",
-      "time": "19:20",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-16 19:20:48\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
       "chars": 133
     },
     {
@@ -652,13 +701,6 @@
       "kind": "每日简报",
       "text": "**账号数据**\n- 粉丝 10、关注 44、获赞与收藏 383，三项都没有变化，这是第 29 次采集得到的同一组数字\n- 首屏 12 条笔记的点赞合计 110，逐条都没有变化；《七秒之外》36 赞、《以终为始》23 赞\n- 这是连续第三天整张表都没有变化；粉丝已连续 21 天不变，距上次发布已有二十五天\n- 变化最大的三项全是 0：获赞与收藏、首屏合计、粉丝\n- 脚本第一次启动时，Chrome 没有暴露 devtools 端口；等端口起来后，第二次运行成功。数据已存到 `outputs/xhs-data/2026-11-17.json`\n\n**领域趋势**\n- 小红书在 11 月 16 日测试独立 App「搭搭」：普通人可以把自身经验封装成领域 Agent「搭子」，把它拉进群聊，并且它与账号打通后可以读取公开主页信息（mjzj.com、ebrun）\n- 11 月 16 日的热榜上，搞笑类仍以「具体对象 + 一个动作 + 意外结果」为主：新上榜的有「和好朋友出来玩没必要太正常」2033 万、「小猫追鱼影追了个寂寞」1827 万；情绪向新上榜「把日常拍成电影情绪感大片」1848 万（socialtoai.com）\n- 11 月的风控全面收紧：AI 生成素材必须在发布页勾选「AI 辅助创作」，并且首次加入关联账号条款（10100.com、新浪财经公告）\n\n**行动建议**\n- 今天发《AI 记不住的那件事》，套用《七秒之外》的结构：具体场景、专属细节、结尾不做总结，全文 300 字以内，配一张随手拍\n- 标题改成「谁 + 动作 + 意外结果」，例如「猫替我签收了外卖」\n\n站点已更新：main @ f2ccbb6（Cloudflare Pages 重建中）",
       "chars": 737
-    },
-    {
-      "date": "2026-11-16",
-      "time": "13:19",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-16 13:19:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
     },
     {
       "date": "2026-11-16",
@@ -673,13 +715,6 @@
       "kind": "ab304646518c",
       "text": "{\"ok\": true} — 「吃饭不积极 思想有问题」已推送到 NOVA 屏幕，停留 300 秒。",
       "chars": 50
-    },
-    {
-      "date": "2026-11-16",
-      "time": "07:18",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-16 07:18:50\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
     },
     {
       "date": "2026-11-16",
@@ -883,27 +918,6 @@
       "kind": "每日简报",
       "text": "**账号数据**\n- 粉丝 10（0）、关注 44（0）、获赞与收藏 379（0）；15 次采集均为 10 粉丝，赞粉比 37.9:1\n- 首屏 12 条笔记逐条比对 **0 条变动**（合计 108 赞）；《七秒之外》34、《以终为始》23 均零增长\n- 昨天唯一上涨的《把自己还给生活》停在 6，长尾赞没有续上；距上次发布已 **11 天**，无新笔记\n- 已存 `outputs/xhs-data/2026-11-02.json`（今日全量零变化，账号处于静止而非慢速增长）\n\n**领域趋势**\n- 「纯过日子」话题热度破千万、近 30 天互动 **+893%**，报告原话「这是道理过剩的时代，我不想再听道理了」——账号题材正属于被点名的「过度思考」（千瓜数据 Q3）\n- 平台重定义搞笑：B 站鬼畜、抖音抽象、**小红书是生活幽默**，范本是吕严「食不言」、「晶惊好梦」的新笑场（网易科技）\n- 实时榜第 15 天仍是同一批 20 条、连顺序都没动（榜首旅行拍照姿势），旅行/风景/古诗词与账号体裁不在一格（soso.re 11-02 08:01 实测）\n\n**行动建议**\n- 今晚发《今晚 8 点我在厨房干了件没用的事》，正文只写时间、钱数、用时三个数字\n- 《七秒之外》结尾改成二选一提问「先想起的是人，还是那件事」，只改一句\n\n站点已更新：main @ 22db324（HEAD 与 origin/main 一致，Cloudflare Pages 将重建）；首次取数第 1 次调用 chrome 未暴露 devtools 端口，第 2 次成功。",
       "chars": 681
-    },
-    {
-      "date": "2026-10-31",
-      "time": "19:02",
-      "kind": "每日简报",
-      "text": "**账号数据**（11-01 07:06 实测）\n- 粉丝 10（连续第 14 次采集没有变化），获赞与收藏 378 → 379（+1）\n- 唯一变化是《把自己还给生活》5 → 6；这 1 个赞来自十天前老稿的长尾，并非新流量进入推荐池\n- 《七秒之外》34、《以终为始》23 继续没有变化；首屏 12 条合计 108 赞，距上次发布已十天\n\n**领域趋势**\n- 情绪治愈类搜索同比增长 146%，其中「情感共鸣」增长 2384%、「深度思考」增长 717%——账号题材正好对应这一类，缺的是能被搜到的具体词（快读研报、北京日报）\n- 平台公开称 50% 流量给千粉以下普通人；每天新增 700 万+ 条笔记（北京日报）\n- 11-01 06:55 的热榜已连续 14 天没有换批，拼豆系掉到 241.7 万与 231.8 万，「热词套用」的做法窗口关闭（soso.re、46.la）\n\n**行动建议**\n- 今天发《周一早上我先跟老己请假》，标题带「周一」「上班」\n- 老稿《七秒之外》只改结尾，加一句二选一提问\n\n站点已更新：main @ a50570e（brief、hot、reports 三个文件已推送，Cloudflare Pages 将重建）",
-      "chars": 528
-    },
-    {
-      "date": "2026-10-30",
-      "time": "19:02",
-      "kind": "每日简报",
-      "text": "**账号数据**（10-31 07:06 北京时间，CDP 实测）\n- 粉丝 10（0）、关注 44、获赞与收藏 378（连续第 5 天静止）；12 条在架笔记逐条比对，合计 107 赞一分未动\n- 《七秒之外》34、《以终为始》23，均零增长；无新笔记，距上次发布已九天\n- 脚本前两次失败（首调 chrome 未开 9333 端口、第二次 Page.navigate 的 WebSocket 20 秒超时），第三次在已停在个人页的标签上成功；数据已存 outputs/xhs-data/2026-10-31.json\n\n**领域趋势**\n- 热榜第三天同一批：前排全是旅行/风景（947.5 万、934.8 万、903.2 万），昨天那套「自造名词」掉到 200 万级（火漆印章 241.7 万、遛狗法 231.8 万），跟风窗口关了 · soso.re 06:55 / 46.la\n- 万圣节同类笔记 19 篇里只有 3 篇写档期、1 篇标价，评论区全是「怎么收费」——节日赛道缺硬信息不缺喊话 · 什么值得买 10-27\n- CES 拆开：点赞 ×1、评论 ×4、跟帖 ×8，搜索占 35–65% 流量；这解释 107 赞 0 涨粉 · 网易\n\n**行动建议**\n- 今天发《我今年扮的是「没下班的我」》，纸袋头 15 分钟，正日唯一窗口\n- 新稿结尾换二选一提问（如「碗当晚洗还是第二天洗」），换评论不换赞\n\n站点已更新：main @ 5a2dbc6（brief.json 数据+选题已同步，Cloudflare Pages 自动重建）",
-      "chars": 673
-    },
-    {
-      "date": "2026-10-30",
-      "time": "12:01",
-      "kind": "ab304646518c",
-      "text": "推送失败：两次均返回 `HTTP 503: Terminal offline`，NOVA 电气鼠不在线（约间隔 10 秒重试一次），横幅未显示。设备联网后需重推。",
-      "chars": 81
     }
   ]
 }
