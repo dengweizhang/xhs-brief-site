@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-15T19:03:01",
-  "count": 146,
+  "generated_at": "2026-12-16T19:02:23",
+  "count": 148,
   "reports": [
+    {
+      "date": "2026-12-16",
+      "time": "15:12",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-16 15:12:37\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-12-16",
+      "time": "12:00",
+      "kind": "ab304646518c",
+      "text": "推送失败：设备离线。命令已执行两次，两次都返回 `HTTP 503: Terminal offline`，因此没有向屏幕推送任何内容。",
+      "chars": 67
+    },
+    {
+      "date": "2026-12-16",
+      "time": "09:11",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-16 09:11:37\n**Mode:** no_agent (script)\n**Status:** script failed\n\nScript exited with code 1\nstdout:\n没有抓到商品（页面可能被拦或结构变了）",
+      "chars": 188
+    },
+    {
+      "date": "2026-12-16",
+      "time": "09:09",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-12-16 09:09:39\n**Mode:** no_agent (script)\n**Status:** script failed\n\nScript exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1320, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1386, in request\n    self._send_request(method, url, body, headers, encode_chunked)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1432, in _send_request\n    self.endheaders(body, encode_chunked=encode_chunked)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1381, in endheaders\n    self._send_output(message_body, encode_chunked=encode_chunked)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1141, in _send_output\n    self.send(msg)\n    ~~~~~~~~~^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1085, in send\n    self.connect()\n    ~~~~~~~~~~~~^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1520, in connect\n    super().connect()\n    ~~~~~~~~~~~~~~~^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1051, in connect\n    self.sock = self._create_connection(\n                ~~~~~~~~~~~~~~~~~~~~~~~^\n        (self.host,self.port), self.timeout, self.source_address)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/socket.py\", line 850, in create_connection\n    for res in getaddrinfo(host, port, 0, SOCK_STREAM):\n               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/socket.py\", line 989, in getaddrinfo\n    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsocket.gaierror: [Errno -2] Name or service not known\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 165, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 118, in main\n    products = keep_stools(fetch_all())\n                           ~~~~~~~~~^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 59, in fetch_all\n    items, _ = fetch_page(None)\n               ~~~~~~~~~~^^^^^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 46, in fetch_page\n    with urllib.request.urlopen(req, timeout=25) as resp:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 187, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 487, in open\n    response = self._open(req, data)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 504, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n                              '_open', req)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 464, in _call_chain\n    result = func(*args)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1368, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1323, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno -2] Name or service not known>",
+      "chars": 4914
+    },
+    {
+      "date": "2026-12-15",
+      "time": "19:03",
+      "kind": "每日简报",
+      "text": "**账号数据**\n- 10 粉 / 402 获赞与收藏 / 37 条笔记（12-16 11:02 北京时间 CDP 实测；本次数据存入 `xhs-data/2026-12-16.json`，按北京日期命名，避免覆盖已有的 `2026-12-15.json`）\n- 24 小时变化：粉丝 0；获赞与收藏 401→402，增加 1；单篇笔记只有《以终为始》从 25 赞增至 26 赞\n- 变化最大的三项：获赞与收藏增加 1，《以终为始》增加 1，粉丝没有变化；其余 36 条笔记零变化，已连续四天没有发新笔记\n- 四日趋势：12/11 为 398 获赞与收藏、点赞合计 281；今日为 402、284；四天增长全部来自老笔记的自然流量\n\n**领域趋势**\n- 平台治理：小红书披露近半年处置「伪装普通人」虚假账号 86 万个；12/14 薯管家公告称两个月处置恶意起号账号 14 万个，并点名「滥用 AI 工具、低质内容诱骗互动」（今日头条转南方+ 12-15；新浪新闻 12-14）\n- 小红书热搜榜发生变化：连续多日上榜的旅行摄影三条内容跌出前三；新榜首是「这个辣度在你们那边属于什么级别」2161 万、「塑料吸管圆柱视觉装置」2146 万、「小猪步伐走出超模感」1788 万（xtikapi / SocialToAI 12-16）\n- 爆款内容结构：12/14 的 314 条点赞≥8000 的笔记共 596.6 万赞；搞笑整活与生活情景仍在流量前三，AI 实测与考试学习的转发、收藏效率最高（neodrop 12-15 发布）\n\n**行动建议**\n- 今天补发《七秒之外》7 秒竖屏视频\n- 写《AI 排的日程我执行了一天》实录\n\n站点已更新：main @ b978223（`brief: 2026-12-16 11:03 数据刷新`），已用 git ls-remote 核对远端一致，Cloudflare Pages 将自动重建",
+      "chars": 817
+    },
     {
       "date": "2026-12-15",
       "time": "18:01",
@@ -683,20 +718,6 @@
     },
     {
       "date": "2026-11-24",
-      "time": "07:50",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-24 07:50:48\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-24",
-      "time": "01:49",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-24 01:49:48\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
-    },
-    {
-      "date": "2026-11-24",
       "time": "01:34",
       "kind": "aaefb4b5ccfb",
       "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-24 01:34:22\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
@@ -1016,13 +1037,6 @@
       "kind": "ab304646518c",
       "text": "推送失败：设备离线（两次均为 HTTP 503 Terminal offline），消息未上屏。",
       "chars": 48
-    },
-    {
-      "date": "2026-11-08",
-      "time": "19:02",
-      "kind": "每日简报",
-      "text": "**账号数据**\n- 粉丝 10（连续第 14 天没有增长）；获赞与收藏从 379 变成 381（+2），在停了 8 天之后首次回升\n- 《七秒之外》从 34 变成 35（+1），在连续十八天没有变化后重新开始增长；首屏 12 条笔记合计从 108 变成 109 赞\n- 变化最大的三项：获赞与收藏 +2、《七秒之外》+1、粉丝 0（其余 11 条笔记逐条比对，均无变化）\n- 笔记总数 65，首屏仍只有 12 条，距上次发布已有十八天；xhs_cdp.py stats 第 1 次运行时没有暴露 devtools 端口而退出，第 2 次成功\n\n**领域趋势**\n- 11-06 公告的细则被逐条转出：「评论区协同营销」被单列为违规项，多账号分工接力推荐、批量复读或纯符号评论堆互动都算违规，可阶梯式限制评论直到永久封禁（新浪财经）\n- 今日热榜第 12 位是「辞职后睡到下午不再焦虑」，热度 1898 万；前 20 名里有 4 条是「自己做出一件小东西」（SocialToAI 小红书热榜）\n- 官方热搜中与拼豆相关的占了三个位置：拼豆作画 749.8 万、拼豆做火漆印章 241.7 万；手工、复刻类笔记在榜的数量超过旅行和美妆（hot-search-crawler 归档）\n\n**行动建议**\n- 今晚拼豆，标题带具体时间：拼到凌晨两点\n- 在《七秒之外》下面补一条自评论，接住新增曝光\n\n站点已更新：main @ 4e74439（Cloudflare Pages 将自动重建）",
-      "chars": 642
     }
   ]
 }
