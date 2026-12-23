@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-21T19:01:57",
-  "count": 150,
+  "generated_at": "2026-12-22T19:02:22",
+  "count": 151,
   "reports": [
+    {
+      "date": "2026-12-22",
+      "time": "15:37",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-22 15:37:35\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-12-22",
+      "time": "12:00",
+      "kind": "ab304646518c",
+      "text": "NOVA 离线，请求失败：推送返回 `HTTP 503: Terminal offline`，重试一次后仍是 503。未确认送达，未伪造成功。",
+      "chars": 71
+    },
+    {
+      "date": "2026-12-22",
+      "time": "09:36",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-22 09:36:37\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-12-22",
+      "time": "09:21",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-12-22 09:21:10\n**Mode:** no_agent (script)\n\n---\n\n抓到 34 个凳子，触发 0 条提醒",
+      "chars": 133
+    },
+    {
+      "date": "2026-12-22",
+      "time": "03:35",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-22 03:35:35\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-12-21",
+      "time": "21:34",
+      "kind": "5d9aa71aa420",
+      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-21 21:34:35\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
+      "chars": 133
+    },
+    {
+      "date": "2026-12-21",
+      "time": "21:20",
+      "kind": "aaefb4b5ccfb",
+      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-12-21 21:20:10\n**Mode:** no_agent (script)\n\n---\n\n抓到 34 个凳子，触发 0 条提醒",
+      "chars": 133
+    },
+    {
+      "date": "2026-12-21",
+      "time": "19:02",
+      "kind": "每日简报",
+      "text": "## 账号数据\n- 10 粉丝，关注 44，获赞与收藏 402，可见 37 条笔记；与 12/21 11:00 相比，**赞藏 -1**，**粉丝 0**\n- 唯一变化来自《七秒之外》的点赞数从 48 降到 47；点赞合计从 286 降到 285。其余 36 条不变，已连续第六天没有发布新笔记\n- 七日趋势：从 12/15 到 12/22，赞藏各为 401 和 402，合计从 283 到 285，只涨了 1 个赞藏；粉丝转化仍是 402 比 10（40 : 1）\n- 数据已写入 `~/ai-workbench/outputs/xhs-data/2026-12-22.json`\n\n## 领域趋势\n- 12/22 小红书热搜 15 个条目中，有 11 个换新：榜首仍是「后会友期对钱保持高度警惕」（2276 万），新上榜的有「沙子如何变成芯片」和「从脑科学角度聊聊快速复习」；「为羊年手搓一只美绵绵」以 1850 万在榜；来源：xtikapi.com、tunbang.com\n- 「日食记」被小红书质疑帖指成片由 AI 生成，该帖获 3500 赞；团队公开原始素材和工程文件以证明是真人实拍；12/19 姜老刀回应「手搓不是执念」；来源：客家新闻网、itbear.com.cn\n- AI 标识治理趋于严格：12/8 起，未主动标识 AI 生成内容的笔记会被限流；平台已处置约 13 万个 AI 托管发布的账号；来源：scwepr.com\n\n## 行动建议\n- 拍电气鼠 7 秒竖屏，标题带「手搓」\n- 顺着「对钱保持警惕」写花钱糗事\n\n站点已更新：main @ 850da26（brief.json 数据已刷新并推送，Cloudflare Pages 将重建）",
+      "chars": 732
+    },
     {
       "date": "2026-12-21",
       "time": "15:33",
@@ -634,13 +690,6 @@
     },
     {
       "date": "2026-12-04",
-      "time": "19:53",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-04 19:53:00\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 2 个\n  [新品] DECATHLON男士SPORTSWEAR城市机能-羽绒服-灰卡其绿色  ￥699.90 / 8.8折 / 原价￥799.90\n  [尾货] SIMONDTRAVEL 500 女士徒步旅行耐穿紧身裤  ￥109.90 / 5.5折 / 原价￥199.90",
-      "chars": 268
-    },
-    {
-      "date": "2026-12-04",
       "time": "19:51",
       "kind": "aaefb4b5ccfb",
       "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-12-04 19:51:30\n**Mode:** no_agent (script)\n\n---\n\n抓到 34 个凳子，触发 0 条提醒",
@@ -652,13 +701,6 @@
       "kind": "每日简报",
       "text": "**账号数据**\n- 10 粉、44 关注、395 获赞与收藏，37 条笔记合计 279 赞，距上次发布 42 天\n- 与昨日 20:52 抓取对比，相隔 11 小时：粉丝、获赞与收藏、单篇点赞全部持平，变化最大的三项都没有变化（头部仍是《灵魂之爱》65、《七秒之外》43、《以终为始》25）\n- 已写入 `~/ai-workbench/outputs/xhs-data/2026-12-05.json`\n\n**领域趋势**\n- 千瓜 12/3：《后会友期》话题 30 天浏览 80 亿，#后会友期 近两周笔记 +216%，「女性友谊」环比 +846%（163.com）\n- Neodrop 12/3 复盘：情感类中位赞 24、过千赞率 7.1%，在十个内容类别中均居第一；当天呈现「情绪视觉吸赞、干货攒藏」的分化格局（neodrop.ai）\n- 今晨 05:03 热搜前六全是旅行、摄影、美食类出片内容，第一为「万能旅行拍照姿势」918.6 万（tunbang.com）\n\n**行动建议**\n- 写和朋友久别重逢的那顿饭，只写动作，不写感受\n- 翻相册挑九张旧图，正文只说一句实话\n\n站点已更新：main @ cb5852d（Cloudflare Pages 重建中；brief.json、hot.json、reports.json 已一并提交）",
       "chars": 574
-    },
-    {
-      "date": "2026-12-04",
-      "time": "13:51",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-04 13:51:57\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
     },
     {
       "date": "2026-12-04",
@@ -676,13 +718,6 @@
     },
     {
       "date": "2026-12-04",
-      "time": "07:51",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-12-04 07:51:02\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 3 个\n  [特惠] KUIKMA网球渔夫帽T60-白色/条纹  ￥14.90 / 2.5折 / 原价￥59.90\n  [新品] DECATHLON儿童保暖紧身运动裤 - 板岩灰  ￥49.90 / 5折 / 原价￥99.90\n  [特惠] VAN RYSEL公路骑行头盔（亚洲版型+MIPS系统）RCR-F-原色  ￥699.90 / 7.8折 / 原价￥899.90",
-      "chars": 315
-    },
-    {
-      "date": "2026-12-04",
       "time": "07:50",
       "kind": "aaefb4b5ccfb",
       "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-12-04 07:50:35\n**Mode:** no_agent (script)\n**Status:** script failed\n\nScript exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1320, in do_open\n    h.request(req.get_method(), req.selector, req.data, headers,\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              encode_chunked=req.has_header('Transfer-encoding'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1386, in request\n    self._send_request(method, url, body, headers, encode_chunked)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1432, in _send_request\n    self.endheaders(body, encode_chunked=encode_chunked)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1381, in endheaders\n    self._send_output(message_body, encode_chunked=encode_chunked)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1141, in _send_output\n    self.send(msg)\n    ~~~~~~~~~^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1085, in send\n    self.connect()\n    ~~~~~~~~~~~~^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/http/client.py\", line 1527, in connect\n    self.sock = self._context.wrap_socket(self.sock,\n                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\n                                          server_hostname=server_hostname)\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/ssl.py\", line 457, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/ssl.py\", line 1088, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/ssl.py\", line 1384, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 165, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 118, in main\n    products = keep_stools(fetch_all())\n                           ~~~~~~~~~^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 59, in fetch_all\n    items, _ = fetch_page(None)\n               ~~~~~~~~~~^^^^^^\n  File \"/home/davin/.hermes/scripts/ikea_stool_watch.py\", line 46, in fetch_page\n    with urllib.request.urlopen(req, timeout=25) as resp:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 187, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 487, in open\n    response = self._open(req, data)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 504, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n                              '_open', req)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 464, in _call_chain\n    result = func(*args)\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1368, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/davin/.hermes/tools/python-3.14.7+202****0901-linux-x64/lib/python3.14/urllib/request.py\", line 1323, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>",
@@ -694,13 +729,6 @@
       "kind": "ab304646518c",
       "text": "推送失败：两次都返回 `HTTP 503 Terminal offline`，且本机没有 `/dev/ttyACM*` 设备，说明 NOVA 电气鼠未连接/不在线。未推送成功。",
       "chars": 88
-    },
-    {
-      "date": "2026-11-29",
-      "time": "14:58",
-      "kind": "5d9aa71aa420",
-      "text": "# Cron Job: 迪卡侬尾货监控\n\n**Job ID:** 5d9aa71aa420\n**Run Time:** 2026-11-29 14:58:08\n**Mode:** no_agent (script)\n\n---\n\n抓到 20 个商品，其中新出现 0 个",
-      "chars": 133
     },
     {
       "date": "2026-11-29",
@@ -997,25 +1025,11 @@
       "chars": 62
     },
     {
-      "date": "2026-11-18",
-      "time": "01:22",
-      "kind": "aaefb4b5ccfb",
-      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-18 01:22:23\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
-      "chars": 133
-    },
-    {
       "date": "2026-11-17",
       "time": "19:03",
       "kind": "每日简报",
       "text": "**账号数据**（11-18 采集，CDP 第 2 次成功）\n- 粉丝 10，连续 22 天零增长（第 30 次同一个数字）\n- 获赞与收藏 383 → 384（+1），383 卡了四天后首次回血\n- 首屏 12 条合计仍 110 赞，逐条零变动：《七秒之外》36、《以终为始》23\n- 变化最大三项：赞藏 +1；单篇笔记 0；粉丝 0 —— 新增那 1 赞不在任何可见笔记上，是旧稿长尾\n- 笔记总数 65，距上次发布已二十六天\n\n**领域趋势**\n- 小红书就「搭搭」内测被新浪科技求证，官方「暂无回应」；同期技术团队官宣 Personal Agent「蜜薯」（AI 生活搭子，Rokid 眼镜渐进式感知）— finance.sina.com.cn / ofweek\n- 11/17 热榜老爆点数值一天没动（拉布拉多 2005 万、母女互换 1955 万），新进榜的是「当我正要出门却被甄嬛传硬控」1868 万、「我找到了公主的雨伞」1851 万 — socialtoai.com\n- 情绪内容对照实测：同一账号「干货+情绪确认」比纯干货评论率高 2.5 倍、转发近 3 倍 — eshutong.com\n\n**行动建议**\n- 发《AI 替我说完那句话，我却想删掉》，只写你删掉的那一句\n- 标题只留动作：「猫替我签收了外卖」，删掉所有感悟词\n\n站点已更新：main @ baf315c（Cloudflare Pages 将自动重建）",
       "chars": 620
-    },
-    {
-      "date": "2026-11-17",
-      "time": "13:21",
-      "kind": "aaefb4b5ccfb",
-      "text": "# Cron Job: 宜家凳子优惠监控\n\n**Job ID:** aaefb4b5ccfb\n**Run Time:** 2026-11-17 13:21:24\n**Mode:** no_agent (script)\n\n---\n\n抓到 33 个凳子，触发 0 条提醒",
-      "chars": 133
     },
     {
       "date": "2026-11-17",
@@ -1044,13 +1058,6 @@
       "kind": "每日简报",
       "text": "**账号数据**\n- 粉丝 10 / 关注 44 / 获赞与收藏 383；24 小时全表再次零变动（连续第二天）\n- 变化最大的三项：没有——赞藏、粉丝、首屏单篇点赞全部 +0；《七秒之外》仍 36 赞，首屏 12 条合计 110\n- 粉丝连续第 20 天不动，第 28 次采集同一数字；距上次发布二十四天，仍无新笔记\n- 存档：`outputs/xhs-data/2026-11-16.json`（脚本第 1 次仍报 devtools 端口未暴露，第 2 次成功）\n\n**领域趋势**\n- 官方口径（运营号转述、MSN 转载）：50%+ 大盘流量倾斜千粉以下创作者，走「种子人群→爬坡进池」机制，中长视频推荐期 90 天——本号正好在被倾斜的一半里，首图前三秒定生死。来源 msn.cn\n- 11/15 热榜 20 条：剧集/综艺/明星占大半，搞笑上榜的全是「具体对象+一个动作+意外」（小浣熊挤不进排水口 2146 万、拉布拉多扫倒古筝 2005 万），抽象情绪金句一条没有。来源 dataxapi.com\n- 情感类是最均匀赛道（175 条、中位 33 赞、49 条过百，头部是反问句标题）；横向对比本周起进入增量管控。来源 neodrop.ai / woshizmt.cn\n\n**行动建议**\n- 今晚发：照《七秒之外》结构写新稿\n- 标题只写「谁+动作+意外结果」\n\n站点已更新：main @ d132b2a（Cloudflare 重建中）；附带的 xhs_hot.py 抓热搜失败（SSL handshake timeout），bried 的 topics/directions/diagnosis 均已写入。",
       "chars": 711
-    },
-    {
-      "date": "2026-11-14",
-      "time": "19:02",
-      "kind": "每日简报",
-      "text": "**账号数据**\n- 粉丝 10（0）、获赞与收藏 383（0）、《七秒之外》36（0）——过去 24 小时全表零变动，是近三周第一次真正静止，前一天的 +2 只维持了一天\n- 首屏 12 条合计 110 赞，逐条零变动；粉丝连续第 19 天没动；距上次发布已 23 天\n- 数据源：CDP 实测（第 1 次 devtools 端口未起，第 2 次成功），已存 `outputs/xhs-data/2026-11-15.json`\n\n**领域趋势**\n- 横向对比治理细则的时间表已经落地：11 月中旬起对增量内容开始管控、11 月下旬回扫存量，只有存在竞争关系的产品之间的横向对比才禁止商业分发，“红黑榜 / N 款实测”这类内容也不例外（woshizmt.cn）\n- 11/6 公告：对虚假、低质量营销的处罚按情节逐级加重，从限流、折叠、删除，到限制评论直至永久封禁；组织化营销还要追溯关联账号与幕后组织方（新浪财经）\n- 流量逻辑从“赌一条爆款”转向“在搜索里占位”：推荐流量在发布后 24–72 小时内衰减，搜索结果里的排名却能持续数月带来曝光（163.com）\n\n**行动建议**\n- 今晚 21 点发一条 10 秒实拍，别先想选题\n- 标题写场景词，别写抽象词\n\n站点已更新：main @ 2298ce2（Cloudflare Pages 重建中）",
-      "chars": 580
     }
   ]
 }
